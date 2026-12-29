@@ -12,6 +12,7 @@ public class MainActivity extends AppCompatActivity {
 
     private EditText etName;
     private EditText etPhone;
+    private EditText etAddress;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -20,6 +21,7 @@ public class MainActivity extends AppCompatActivity {
 
         this.etName = findViewById(R.id.etName);
         this.etPhone = findViewById(R.id.etPhone);
+        this.etAddress = findViewById(R.id.etAddress);
         final Button btnOpenDetails = findViewById(R.id.btnOpenDetails);
 
         btnOpenDetails.setOnClickListener(new View.OnClickListener() {
@@ -33,11 +35,12 @@ public class MainActivity extends AppCompatActivity {
     private void openDetailsScreen() {
         final String name = this.etName.getText().toString().trim();
         final String phone = this.etPhone.getText().toString().trim();
+        final String address = this.etAddress.getText().toString().trim();
 
-        if (name.isEmpty() || phone.isEmpty()) {
+        if (name.isEmpty() || phone.isEmpty() || address.isEmpty()) {
             Toast.makeText(
                     MainActivity.this,
-                    "נא למלא שם ומספר טלפון",
+                    "נא למלא שם ומספר טלפון וכתובת",
                     Toast.LENGTH_SHORT
             ).show();
         } else {
@@ -47,6 +50,7 @@ public class MainActivity extends AppCompatActivity {
             );
             intent.putExtra(DetailsActivity.EXTRA_NAME, name);
             intent.putExtra(DetailsActivity.EXTRA_PHONE, phone);
+            intent.putExtra(DetailsActivity.EXTRA_ADDRESS, address);
             startActivity(intent);
         }
     }

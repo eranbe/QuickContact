@@ -20,6 +20,14 @@
         android:hint="מספר טלפון"
         android:inputType="phone" />
 
+    <EditText
+        android:id="@+id/etAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="כתובת"
+        android:inputType="textPostalAddress" />
+
     <Button
         android:id="@+id/btnOpenDetails"
         android:layout_width="match_parent"

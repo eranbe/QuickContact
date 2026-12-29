@@ -19,6 +19,13 @@
         android:text="פתח בחייגן" />
 
     <Button
+        android:id="@+id/btnGeo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="פתח במפה" />
+
+    <Button
         android:id="@+id/btnBack"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
